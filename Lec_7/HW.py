@@ -69,13 +69,13 @@
 s=int(input("Enter a no.:"))
 e=int(input("End:"))
 
-#print n no.
-for num in range(s,e+1):
-    print(num)
-    print("\n")
-for num in range(s,e+1):
-    if num%2==0:
-        print(num)
+# #print n no.
+# for num in range(s,e+1):
+#     print(num)
+#     print("\n")
+# for num in range(s,e+1):
+#     if num%2==0:
+#         print(num)
       
 n=int(input("Enter number:"))  
 for num in range(1,6):
